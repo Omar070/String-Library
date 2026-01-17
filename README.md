@@ -1,0 +1,1 @@
+# Project 7 String Library (Mine)
